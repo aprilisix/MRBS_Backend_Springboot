@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: booking-service
+
+  datasource:
+    url: jdbc:postgresql://postgres:5432/booking_db
+    username: booking_user
+    password: booking123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  flyway:
+    enabled: false
+
+server:
+  port: 8083
+
+app:
+  jwt:
+    secret: "my-super-long-secret-key-1234567890-1234567890"
+
+internal:
+  userServiceKey: dev-internal-key-123
+
+services:
+  user:
+    baseUrl: http://user-service:8082
+  room:
+    baseUrl: http://room-service:8085

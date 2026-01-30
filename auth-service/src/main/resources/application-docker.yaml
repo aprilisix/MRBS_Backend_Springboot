@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: auth-service
+
+server:
+  port: 8081
+
+app:
+  jwt:
+    secret: "my-super-long-secret-key-1234567890-1234567890"
+    expiresMinutes: 1440
+
+services:
+  user:
+    baseUrl: http://user-service:8082
+
+internal:
+  apiKey: dev-internal-key-123
